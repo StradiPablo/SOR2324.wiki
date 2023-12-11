@@ -1,2 +1,0 @@
-[Tema 1](https://github.com/profe0307/SOR2324/wiki/Conceptos-importantes-del-curso#tema-1)
-> [Arquitectura Cliente servidor](https://github.com/profe0307/SOR2324/wiki/Conceptos-importantes-del-curso#arquitectura-cliente-servidor)
