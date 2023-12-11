@@ -1,4 +1,4 @@
-##  [netplwiz](https://github.com/profe0307/SOR2324/wiki/Comandos-en-windows#netplwiz)
+##  netplwiz
 Para gestionar usuarios en windows (Básico)
 
 ## lusrmgr
